@@ -1,0 +1,42 @@
+/* Basic reset */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+/* Page */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+/* Make all elements use predictable sizing */
+* {
+  box-sizing: border-box;
+}
+
+/* Form controls */
+input,
+select,
+button,
+textarea {
+  font-family: inherit;
+}
+
+/* Ensure typed text is visible */
+input,
+select {
+  color: #172033;
+  background: #ffffff;
+}
+
+/* Remove browser dark-mode interference */
+input::placeholder {
+  color: #8a94a6;
+  opacity: 1;
+}
